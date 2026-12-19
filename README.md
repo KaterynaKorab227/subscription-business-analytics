@@ -46,6 +46,27 @@ The analysis covers the period from February 2024 to August 2025.
 | ROAS (Proxy) | 296.74% |
 | M6 Payment Retention | 42.65% |
 
+
+## Power BI Dashboard
+
+### Executive Overview
+
+![Executive Overview](Dashboard/executive-overview.png)
+
+### Cohort Retention
+
+![Cohort Retention](Dashboard/cohort-retention.png)
+
+### Acquisition Channels
+
+![Acquisition Channels](Dashboard/acquisition-channels.png)
+
+## Project Files
+
+- [SQL Scripts](SQL_Scripts/)
+- [Business Report (Ukrainian)](Reports/)
+
+
 ## Main Findings
 
 - Monthly net revenue increased from $1.32K to $34.31K.
